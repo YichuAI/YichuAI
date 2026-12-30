@@ -10,8 +10,8 @@ Independent engineer working on **LLM infrastructure, agent runtimes and embedde
 
 I like problems where "done" is measurable: a handshake that survives every host version, a kernel that gets faster for a reason I can explain, and an honest record of what did *not* work.
 
-**Building** · DeepSeek Harness Connector for VS Code
-**Exploring** · local inference, GPU kernels, dynamic model routing
+**Building** · [DeepSeek Harness Connector for VS Code](https://github.com/YichuAI/deepseek-harness-vscode)<br>
+**Exploring** · local inference, GPU kernels, dynamic model routing<br>
 **Based in** · Shanghai, China
 
 ## Selected work
@@ -19,7 +19,7 @@ I like problems where "done" is measurable: a handshake that survives every host
 ### [DeepSeek Harness Connector for VS Code](https://github.com/YichuAI/deepseek-harness-vscode)
 
 <p>
-  <a href="https://marketplace.visualstudio.com/items?itemName=lucasliang.harness-connector-deepseek"><img src="https://img.shields.io/visual-studio-marketplace/v/lucasliang.harness-connector-deepseek?style=flat-square&label=marketplace" alt="VS Code Marketplace version"></a>
+  <a href="https://marketplace.visualstudio.com/items?itemName=lucasliang.harness-connector-deepseek"><img src="https://badgen.net/vs-marketplace/v/lucasliang.harness-connector-deepseek" alt="VS Code Marketplace version"></a>
   <a href="https://open-vsx.org/extension/lucasliang/harness-connector-deepseek"><img src="https://img.shields.io/open-vsx/v/lucasliang/harness-connector-deepseek?style=flat-square&label=Open%20VSX" alt="Open VSX version"></a>
   <a href="https://github.com/YichuAI/deepseek-harness-vscode/releases"><img src="https://img.shields.io/github/v/release/YichuAI/deepseek-harness-vscode?style=flat-square&label=release" alt="Latest release"></a>
   <a href="https://github.com/YichuAI/deepseek-harness-vscode/blob/main/LICENSE"><img src="https://img.shields.io/github/license/YichuAI/deepseek-harness-vscode?style=flat-square&label=license" alt="MIT license"></a>
