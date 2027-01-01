@@ -1,12 +1,12 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="assets/banner-light.svg">
-  <img src="assets/banner-light.svg" alt="Yichu — LLM Infra · Agent Runtime · Embedded" width="100%">
+  <img src="assets/banner-light.svg" alt="易触AI · Lucas liang（易老师）— LLM Infra · Agent Runtime · Embedded" width="100%">
 </picture>
 
-## Hi, I'm Yichu
+## Hi, I'm Lucas (易老师)
 
-Independent engineer working on **LLM infrastructure, agent runtimes and embedded software**. C/C++ is home turf; these days most of my time goes to where a model runtime meets the tools people actually use — the editor client, the session protocol, the kernel, the diff.
+I'm the independent engineer behind **易触AI**, working on **LLM infrastructure, agent runtimes and embedded software**. C/C++ is home turf; these days most of my time goes to where a model runtime meets the tools people actually use — the editor client, the session protocol, the kernel, the diff.
 
 I like problems where "done" is measurable: a handshake that survives every host version, a kernel that gets faster for a reason I can explain, and an honest record of what did *not* work.
 
@@ -82,7 +82,7 @@ Both stopped short of the leaderboard top. The real payload is the method: 26 st
 
 ## 中文
 
-独立工程师，C/C++ 出身，做 **LLM 基础设施、Agent 运行时和嵌入式软件**。更喜欢边界清楚、结果可量化的问题：跨版本的协议握手、微秒级预算的算子，以及把「此路不通」连数字一起记下来的负结果。
+我是易老师，独立工程师，账号「易触AI」（GitHub: YichuAI）。C/C++ 出身，做 **LLM 基础设施、Agent 运行时和嵌入式软件**。更喜欢边界清楚、结果可量化的问题：跨版本的协议握手、微秒级预算的算子，以及把「此路不通」连数字一起记下来的负结果。
 
 目前主要在维护 [DeepSeek Harness Connector](https://github.com/YichuAI/deepseek-harness-vscode)——把已经跑起来的 DeepSeek Harness 接进 VS Code，让浏览器和编辑器共用同一个会话；另外整理了摩尔线程 S3 算子挑战赛的 TileLang 实现和 26 条判负记录。
 
